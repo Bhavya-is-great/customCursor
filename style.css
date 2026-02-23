@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: #000;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+}
+
+input {
+    display: none;
+}
+
+.dogy {
+    cursor: url(./dog.png), default !important;
+}
+
+.cursor {
+    width: 32px;
+    height: 32px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+.big {
+    width: 64px;
+    height: 64px;
+    mix-blend-mode: difference;
+}
+label {
+    position: relative;
+    z-index: 999;
+    mix-blend-mode: difference;
+}
